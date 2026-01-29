@@ -18,22 +18,22 @@ print("length_animals returned:", length_animals(animals)) """
 
 #################################################
 
-""" leg_count = {
+leg_count = {
         'lion': 4,
         'snake': 0,
         'spider': 8
 }
 
 
-def has_four_legs(animal_name, leg_count_dict):
-        if animal_name not in leg_count_dict:
-                print("Animal not found in the dictionary.")
-        else:
-                return leg_count_dict.get(animal_name) == 4
+# def has_four_legs(animal_name, leg_count_dict):
+#         if animal_name not in leg_count_dict:
+#                 print("Animal not found in the dictionary.")
+#         else:
+#                 return leg_count_dict.get(animal_name) == 4
 
-print(has_four_legs('lion', leg_count))   # Should return True
-print(has_four_legs('snake', leg_count))   # Should return False
-print(has_four_legs('bird', leg_count))   # Should return error message since 'bird' is not in the dictionary """
+# print(has_four_legs('lion', leg_count))   # Should return True
+# print(has_four_legs('snake', leg_count))   # Should return False
+# print(has_four_legs('bird', leg_count))   # Should return error message since 'bird' is not in the dictionary """
 
 #################################################
 # 1. Function that takes a number and returns its double
@@ -48,6 +48,7 @@ def get_length(my_list):
 # 3. Function that takes an animal name and leg count dict,
 #    returns the number of legs (or 0 if not found)
 def get_leg_count(animal, leg_dict):
+
         return leg_dict.get(animal, 0)
 
 # Test them

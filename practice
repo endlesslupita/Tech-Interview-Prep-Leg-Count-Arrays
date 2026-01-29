@@ -80,8 +80,8 @@ def has_four_legs_v2(animal_name, leg_count_dict):
     """
     Check if an animal has 4 legs (case-insensitive).
     """
-    normalize_animal_name = animal_name.strip().lower()
-    return leg_count_dict.get(normalize_animal_name) == 4
+    clean_name = animal_name.strip().lower()
+    return leg_count_dict.get(clean_name) == 4
 
 # Test it:
 

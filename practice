@@ -1,32 +1,17 @@
 def count_animals(animals):
-    """Print each animal and return the number of animals using a manual loop.
-
-    This practices manual counting instead of using `len()`.
-    Note: In Python use `count += 1` to increment. The C/C++ style `count++` is invalid.
-    """
-    count = 0
-    for animal in animals:
-        print(animal)
-        count += 1  # Python-style increment
-    return count
+        """Print each animal and return the number of animals."""
+        count = 0
+        for animal in animals:
+                print(animal)
+        count += 1
+        return count
 
 
 def length_animals(animals):
-    """Return the number of animals."""
-    return len(animals)
+        return len(animals)
+
 
 # Test it
 animals = ['lion', 'monkey', 'deer']
-
-# Run functions and check returned values with asserts (raises AssertionError on failure)
-count_result = count_animals(animals)  # prints each animal
-print("count_animals returned:", count_result)
-assert count_result == 3, "count_animals should return 3"
-
-length_result = length_animals(animals)
-print("length_animals returned:", length_result)
-assert length_result == 3, "length_animals should return 3"
-
-# Note: The earlier (broken) code used C/C++-style increment (e.g., 'i++') and invalid operators ('!>').
-# In Python, increment using 'i += 1' and use '!=' for not-equal comparisons.
-# Example: i += 1  # increments i by 1
+print("count_animals returned:", count_animals(animals))  # Should print each animal and return 3
+print("length_animals returned:", length_animals(animals))

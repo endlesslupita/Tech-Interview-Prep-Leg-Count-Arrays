@@ -36,7 +36,7 @@ leg_count = {
 # print(has_four_legs('bird', leg_count))   # Should return error message since 'bird' is not in the dictionary """
 
 #################################################
-# 1. Function that takes a number and returns its double
+""" # 1. Function that takes a number and returns its double
 def double(n):
         return n * 2
 
@@ -55,4 +55,35 @@ def get_leg_count(animal, leg_dict):
 print(double(5))                           # Should print 10
 print(get_length(['a', 'b', 'c']))        # Should print 3
 print(get_leg_count('lion', leg_count))   # Should print 4
-print(get_leg_count('bird', leg_count))   # Should print 0
+print(get_leg_count('bird', leg_count))   # Should print 0 """
+##################################################
+# Create this function:
+def normalize_animal_name(animal):
+    """
+    Takes an animal name and returns it in lowercase with no extra spaces.
+    
+    Example:
+        "  LION  " -> "lion"
+        "Monkey" -> "monkey"
+    """
+clean_animal =animal.strip().lower()
+
+
+
+# Test it:
+print(normalize_animal_name("  LION  "))      # Should print "lion"
+print(normalize_animal_name("Elephant"))      # Should print "elephant"
+print(normalize_animal_name("  MoNkEy  "))    # Should print "monkey"
+
+# Now update your has_four_legs function to use normalization:
+def has_four_legs_v2(animal_name, leg_count_dict):
+    """
+    Check if an animal has 4 legs (case-insensitive).
+    """
+    normalize_animal_name = animal_name.strip().lower()
+        return leg_count_dict.get(normalize_animal_name) == 4
+
+# Test it:
+
+print(has_four_legs_v2("LION", leg_count))    # Should print True
+print(has_four_legs_v2("  Lion  ", leg_count))  # Should print True

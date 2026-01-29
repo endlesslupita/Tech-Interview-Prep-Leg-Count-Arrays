@@ -1,0 +1,15 @@
+def count_animals(animals):
+    """Print each animal and return the number of animals."""
+    for animal in animals:
+        print(animal)
+    return len(animals)
+
+
+def length_animals(animals):
+    """Return the number of animals."""
+    return len(animals)
+
+# Test it
+animals = ['lion', 'monkey', 'deer']
+print("count_animals returned:", count_animals(animals))  # Should print each animal and return 3
+print("length_animals returned:", length_animals(animals))

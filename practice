@@ -66,7 +66,7 @@ def normalize_animal_name(animal):
         "  LION  " -> "lion"
         "Monkey" -> "monkey"
     """
-clean_animal =animal.strip().lower()
+    return animal.strip().lower()
 
 
 
@@ -81,7 +81,7 @@ def has_four_legs_v2(animal_name, leg_count_dict):
     Check if an animal has 4 legs (case-insensitive).
     """
     normalize_animal_name = animal_name.strip().lower()
-        return leg_count_dict.get(normalize_animal_name) == 4
+    return leg_count_dict.get(normalize_animal_name) == 4
 
 # Test it:
 

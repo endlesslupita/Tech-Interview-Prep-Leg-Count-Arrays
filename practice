@@ -1,5 +1,5 @@
-def count_animals(animals):
-        """Print each animal and return the number of animals."""
+""" def count_animals(animals):
+        # Print each animal and return the number of animals.
         count = 0
         for animal in animals:
                 print(animal)
@@ -14,4 +14,23 @@ def length_animals(animals):
 # Test it
 animals = ['lion', 'monkey', 'deer']
 print("count_animals returned:", count_animals(animals))  # Should print each animal and return 3
-print("length_animals returned:", length_animals(animals))
+print("length_animals returned:", length_animals(animals)) """
+
+#################################################
+
+leg_count = {
+        'lion': 4,
+        'snake': 0,
+        'spider': 8
+}
+
+
+def has_four_legs(animal_name, leg_count_dict):
+        if animal_name not in leg_count_dict:
+                print("Animal not found in the dictionary.")
+        else:
+                return leg_count_dict.get(animal_name) == 4
+
+print(has_four_legs('lion', leg_count))   # Should return True
+print(has_four_legs('snake', leg_count))   # Should return False
+print(has_four_legs('bird', leg_count))   # Should return error message since 'bird' is not in the dictionary

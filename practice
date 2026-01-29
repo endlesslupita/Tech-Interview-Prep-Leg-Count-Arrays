@@ -3,7 +3,7 @@ def count_animals(animals):
         count = 0
         for animal in animals:
                 print(animal)
-        count += 1
+                count += 1
         return count
 
 

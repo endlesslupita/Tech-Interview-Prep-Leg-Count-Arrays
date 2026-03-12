@@ -87,3 +87,20 @@ def has_four_legs_v2(animal_name, leg_count_dict):
 
 print(has_four_legs_v2("LION", leg_count))    # Should print True
 print(has_four_legs_v2("  Lion  ", leg_count))  # Should print True
+
+##############################################
+# New practice 3/12/2026
+# naive code
+
+def count_four_legged_animals(animals):
+
+    four_legged_animals = 0
+    leg_count_list = ['lion', 'deer', 'elephant', 'horse', 'dog', 'cat']
+
+    for animal in animals:
+        if animal in leg_count_list:
+            four_legged_animals += 1
+
+    return four_legged_animals
+
+print(count_four_legged_animals(animals))

@@ -11,6 +11,8 @@ def count_four_legged_animals(animals):
 
     return four_legged_animals
 
-animals = ['lion','monkey','deer']
 
-print(count_four_legged_animals(animals))
+
+if __name__ == '__main__':
+    animals = ['lion','monkey','deer','snake','elephant']
+    print(count_four_legged_animals(animals))

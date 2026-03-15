@@ -104,3 +104,58 @@ def count_four_legged_animals(animals):
     return four_legged_animals
 
 print(count_four_legged_animals(animals))
+
+
+**************
+practice
+
+test_solution.py
+
+from solution.py import count_four_legged_animals
+
+def test_normal_case_1():
+    assert count_four_legged_animals(['pig','dog','centipede','moose']) == 3
+
+def test_normal_case_2():
+    assert count_four_legged_animals(['dog','cat','chicken']) == 2
+
+def test_normal_case_3():
+    assert count_four_legged_animals(['horse','bird','worm']) == 1
+
+def test_edge_case_1():
+    assert count_four_legged_animals([]) == 0
+
+def test_edge_case_2():
+    assert count_four_legged_animals(['horse']) == 1
+
+def test_edge_case_3():
+    assert count_four_legged_animals(['horse','snake','horse']) == 2
+
+solution.py
+
+def four_legged_count_naive():
+    
+        four_legged_animal_list = ['horse','dog','cat','moose','pig']
+        four_legged_count = 0
+
+        for animal in animals:
+        if animal in four_legged_list:
+                four_legged_count += 1
+        return four_legged_count
+#-------------------------
+optimized:
+
+def count_four_legged_optimized():
+     four_legged_count = 0
+     four_legged_animal_set = {'horse','pig','dog','cat'}
+
+        for animal in animals:
+          if animal in four_legged_animal_set:
+               four_legged_count_optimized += 1
+
+        return four_legged_count_optimized
+
+if __name__ == '__main__':
+        animals = ['horse','snake','pig']
+        print(four_legged_count_naive(animals))
+        print(four_legged_count_optimized(animals))
